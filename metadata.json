@@ -1,0 +1,5 @@
+{
+  "name": "Feed Transport Tracker",
+  "description": "An application to track feed transfers between farms. Users can create new transfer entries and monitor their status (Pending, Delivered). Admins have special privileges to manage master data like farm details.",
+  "requestFramePermissions": []
+}
